@@ -305,6 +305,50 @@ body {
   text-align: justify;
 }
 
+.book-actions {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.book-buy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: linear-gradient(135deg, var(--color-accent) 0%, #a48243 100%);
+  color: #0d100e;
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.65rem 1.6rem;
+  border-radius: 30px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  box-shadow: 0 4px 15px rgba(197, 160, 89, 0.25);
+  transition: var(--transition-smooth);
+  letter-spacing: 0.03em;
+  width: fit-content;
+}
+
+.book-buy-btn:hover {
+  background: linear-gradient(135deg, var(--color-accent-hover) 0%, var(--color-accent) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(197, 160, 89, 0.4);
+  color: #0d100e;
+}
+
+.book-buy-btn:active {
+  transform: translateY(0);
+}
+
+.book-buy-btn svg {
+  transition: transform 0.2s ease;
+}
+
+.book-buy-btn:hover svg {
+  transform: translate(2px, -2px);
+}
+
 /* Footer */
 .footer {
   border-top: 1px solid rgba(255, 255, 255, 0.03);
