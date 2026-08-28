@@ -277,9 +277,15 @@ body {
   gap: 0.8rem;
 }
 
+.book-header-tags {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
 .book-genre {
   display: inline-block;
-  align-self: flex-start;
   background: rgba(197, 160, 89, 0.08);
   border: 1px solid rgba(197, 160, 89, 0.22);
   color: var(--color-accent);
@@ -289,6 +295,30 @@ body {
   border-radius: 12px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+.book-status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.85rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.book-status-tag.status-available {
+  background: rgba(197, 160, 89, 0.15);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  color: #e0bb73;
+}
+
+.book-status-tag.status-coming-soon {
+  background: rgba(200, 63, 63, 0.12);
+  border: 1px solid rgba(200, 63, 63, 0.28);
+  color: #ff7a7a;
 }
 
 .book-title {
@@ -347,6 +377,29 @@ body {
 
 .book-buy-btn:hover svg {
   transform: translate(2px, -2px);
+}
+
+.book-btn-disabled {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-text-muted);
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.65rem 1.6rem;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  letter-spacing: 0.03em;
+  width: fit-content;
+  cursor: default;
+  user-select: none;
+  backdrop-filter: blur(8px);
+}
+
+.book-btn-disabled svg {
+  opacity: 0.7;
 }
 
 /* Footer */
